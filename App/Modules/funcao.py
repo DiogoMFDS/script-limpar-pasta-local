@@ -1,3 +1,4 @@
+
 import Config as cfg
 import os
 import shutil
@@ -117,7 +118,7 @@ class ExcluirArquivos():
             f.write(f" - Livre antes: {self._formatar_tamanho(self.espaco_livre_antes)}\n")
             f.write(f" - Liberado agora: {self.total_megas_liberados:.2f} MB\n")
             f.write(f" - Livre atual: {self._formatar_tamanho(espaco_livre_atual)}\n")
-            f.write(f" - Ocupado pela pasta: {self.total_megas_pasta:.2f} MB\n")
+            f.write(f" - Ocupado pela pasta: {self._formatar_tamanho(self.total_megas_pasta * 1024 * 1024)}\n")
             f.write("-" * espaco + "\n")
             f.write(f"Total de Arquivos Analisados: {self.total_arquivos}\n")
             f.write(f"Total de Arquivos Excluídos: {len(self.arquivos_excluidos)}\n")
